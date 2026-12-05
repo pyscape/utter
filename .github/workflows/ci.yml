@@ -287,7 +287,7 @@ jobs:
         run: cargo install --git https://github.com/pyscape/ripref --rev "$RR_REV" --locked
       - name: Every rr marker resolves to one anchor
         run: rr index && rr verify
-      - uses: crate-ci/typos@276087d9a4f06398b3e04825487805e2d7375888  # v1.52.2
+      - uses: crate-ci/typos@530a344fe896d73d3051f14d9985d10463c95fba  # v1.53.0
       - run: yamllint --strict .
       - run: npx --yes markdownlint-cli2@0.23.2
       - run: |
