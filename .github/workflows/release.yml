@@ -166,7 +166,7 @@ jobs:
           jq -c .dsseEnvelope "${{ steps.attest.outputs.bundle-path }}" > "dist/utter-${GITHUB_REF_NAME}.intoto.jsonl"
           ls -l dist
       - name: GitHub release with the shared libraries and header attached
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60  # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5  # v3.0.6
         with:
           files: dist/*
           body_path: docs/release-notes/${{ github.ref_name }}.md
